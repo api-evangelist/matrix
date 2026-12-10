@@ -138,11 +138,32 @@ Postman and Open Collection request collections.
 - [Matrix Client-Server Account Rooms API](https://apis.io/collections/matrix/open-matrix-rooms-api/)
 - [Matrix Client-Server Account Sync API](https://apis.io/collections/matrix/open-matrix-sync-api/)
 
-#### Governance rules (1)
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Matrix Account Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-account-api-phrasing-overlay/)
+- [Matrix Capabilities Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-capabilities-api-phrasing-overlay/)
+- [Matrix Createroom Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-createroom-api-phrasing-overlay/)
+- [Matrix Devices Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-devices-api-phrasing-overlay/)
+- [Matrix Directory Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-directory-api-phrasing-overlay/)
+- [Matrix Join Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-join-api-phrasing-overlay/)
+- [Matrix Keys Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-keys-api-phrasing-overlay/)
+- [Matrix Login Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-login-api-phrasing-overlay/)
+- [Matrix Logout Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-logout-api-phrasing-overlay/)
+- [Matrix Profile Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-profile-api-phrasing-overlay/)
+- [Matrix Publicrooms Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-publicrooms-api-phrasing-overlay/)
+- [Matrix Refresh Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-refresh-api-phrasing-overlay/)
+- [Matrix Register Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-register-api-phrasing-overlay/)
+- [Matrix Rooms Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-rooms-api-phrasing-overlay/)
+- [Matrix Sync Api Phrasing Overlay](https://apis.io/overlays/matrix/matrix-sync-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Matrix — asyncapi rules](https://apis.io/rules/matrix/matrix-asyncapi-spectral-rules/)
+- [Matrix API Rules](https://apis.io/rules/matrix/matrix-rules/)
 
 #### Security (3)
 
@@ -158,24 +179,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://matrix.org)
 - [Documentation](https://spec.matrix.org/latest/)
+- [Getting started](https://matrix.org/blog/2016/02/10/advanced-synapse-setup-with-let-s-encrypt/)
+- [Pricing](https://matrix.org/homeserver/pricing/)
 - [Support](https://matrix.org/support/)
+- [Changelog](https://matrix.org/category/releases/)
 - [Blog](https://matrix.org/blog/feed/)
+- [Security](https://matrix.org/category/security/)
+- [Terms of service](https://matrix.org/blog/2025/07/terms-update/)
+- [Privacy policy](https://matrix.org/legal/privacy-notice)
 - [GitHub](https://github.com/matrix-org)
+- [Status](https://status.matrix.org/)
 
 ## API Evangelist rating
 
-**Kin Score 28.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 49.7 |
-| Contract governance | 11.4 |
-| Operational transparency | 2.6 |
+| Contract quality | 51.5 |
+| Contract governance | 17.4 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 13.2 |
+| Access clarity | 10.6 |
 
-**Agent readiness 18.3** — agent-aware
+**Agent readiness 19.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -188,7 +216,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -198,6 +226,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
